@@ -22,13 +22,13 @@
    <li> Download & Install </li>
    <li> Using the program </li>
 </ul>
-<h3> Advanced Settings </h3>
+<h3> <a href="https://github.com/realmrvodka/n2d/wiki/Advanced-Settings"> Advanced Settings </a> </h3>
 <p> How to configure the program. </p>
 <ul>
-   <li> Flash Speed </li>
-   <li> Baud Rate </li>
-   <li> Flash Mode </li>
-   <li> Argument Override </li>
+   <li><a href="https://github.com/realmrvodka/n2d/wiki/Advanced-Settings#fm"> Flash Speed </a> </li>
+   <li><a href="https://github.com/realmrvodka/n2d/wiki/Advanced-Settings#bd"> Baud Rate </a> </li>
+   <li><a href="https://github.com/realmrvodka/n2d/wiki/Advanced-Settings#fm"> Flash Mode </a> </li>
+   <li><a href="https://github.com/realmrvodka/n2d/wiki/Advanced-Settings#ao"> Argument Override </a> </li>
 </ul>
 <h3> <a href="https://github.com/realmrvodka/n2d/wiki/Troubleshoot">Help & Support</a> </h3>
 <p> Troubleshoot common problems. </p>
