@@ -30,12 +30,12 @@
    <li> Flash Mode </li>
    <li> Argument Override </li>
 </ul>
-<h3> Help & Support </h3>
+<h3> <a href="https://github.com/realmrvodka/n2d/wiki/Troubleshoot">Help & Support</a> </h3>
 <p> Troubleshoot common problems. </p>
 <ul>
-   <li> Device not detected </li>
-   <li> Driver guide </li>
-   <li> Asking for help </li>
+   <li> <a href="https://github.com/realmrvodka/n2d/wiki/Troubleshoot#dt">Device not detected</a> </li>
+   <li> <a href="https://github.com/realmrvodka/n2d/wiki/Troubleshoot#dg">Driver guide</a> </li>
+   <li> <a href="https://github.com/realmrvodka/n2d/wiki/Troubleshoot#ask">Asking for help</a> </li>
 </ul>
 
 <h6> © realmrvodka 2021 </h6>
