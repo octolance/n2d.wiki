@@ -1,0 +1,43 @@
+<h1> Node2Deauther 2021 </h1>
+
+<p align="center">
+   <img src="https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-logo.png"/>
+</p>
+<h3 align="center">
+   <u>Official Wiki</u>
+</h3>
+
+<h5 align="center">
+   ⚠️ This is the Wiki for the N2D Program if you are looking for information regarding the Deauther software, <a 
+   href="https://github.com/SpacehuhnTech/esp8266_deauther/wiki">click here.</a><br>
+   🛠  This Wiki is still in progress and may be missing lots of information. If you can't find what you're looking for, feel free to ask a question by 
+   raising an issue.
+</h5>
+<hr>
+<h3> Device Compatibility </h3>
+<p> N2D should work with most Espressif devices provided the software you're flashing is compatible. If you're unsure if your device can be used as a Deauther, <a href="https://github.com/spacehuhn/esp8266_deauther/wiki/Supported-Devices"> click here.</p>
+<h3> Using the program </h3>
+<p> How to get and use the program. </p>
+<ul>
+   <li> Download & Install </li>
+   <li> Using the program </li>
+</ul>
+<h3> Advanced Settings </h3>
+<p> How to configure the program. </p>
+<ul>
+   <li> Flash Speed </li>
+   <li> Baud Rate </li>
+   <li> Flash Mode </li>
+   <li> Argument Override </li>
+</ul>
+<h3> Help & Support </h3>
+<p> Troubleshoot common problems. </p>
+<ul>
+   <li> Device not detected </li>
+   <li> Driver guide </li>
+   <li> Self-diagnosing </li>
+   <li> Asking for help </li>
+</ul>
+
+<h6> © realmrvodka 2021 </h6>
+
