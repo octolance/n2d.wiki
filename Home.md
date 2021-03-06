@@ -35,7 +35,6 @@
 <ul>
    <li> Device not detected </li>
    <li> Driver guide </li>
-   <li> Self-diagnosing </li>
    <li> Asking for help </li>
 </ul>
 
