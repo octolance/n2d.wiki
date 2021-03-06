@@ -16,11 +16,11 @@
 <hr>
 <h3> Device Compatibility </h3>
 <p> N2D should work with most Espressif devices provided the software you're flashing is compatible. If you're unsure if your device can be used as a Deauther, <a href="https://github.com/spacehuhn/esp8266_deauther/wiki/Supported-Devices"> click here.</p>
-<h3> Using the program </h3>
+<h3> <a href="https://github.com/realmrvodka/n2d/wiki/Using-the-program"> Using the program </a> </h3>
 <p> How to get and use the program. </p>
 <ul>
-   <li> Download & Install </li>
-   <li> Using the program </li>
+   <li> <a href="https://github.com/realmrvodka/n2d/wiki/Using-the-program#dr"> Download & Install </a> </li>
+   <li> <a href="https://github.com/realmrvodka/n2d/wiki/Using-the-program#usr"> Using the program </a> </li>
 </ul>
 <h3> <a href="https://github.com/realmrvodka/n2d/wiki/Advanced-Settings"> Advanced Settings </a> </h3>
 <p> How to configure the program. </p>
