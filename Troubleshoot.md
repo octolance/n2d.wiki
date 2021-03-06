@@ -33,7 +33,7 @@
    </tr>
 </table>
 
-<p> Once identified, download the appropriate driver here. </p>
+<p> Once identified, download the appropriate driver here. If you are unsure, just install them all. Only one of them will be able to communicate with your device.</p>
 <ol>
    <li> CP210x <a href="https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip">Download</a> </li>
    <li> CH340 <a href="https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Windows_v3_4.zip">Download</a></li>
