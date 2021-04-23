@@ -24,10 +24,14 @@
       <li> If the device disconnects, the indicator will turn red and the next step will be disabled until you select a new device or the device reconnects. <br> <img src="https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-usbbad.png" width="50%" height="50%"/>  </li>
       <li> Upon pressing flash, you will be directed to the flash page which will show an animated lightning bolt indicating progress. <br> <img src="https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-fshs.png" width="50%" height="50%"/> </li>
      <li> You can choose to view diagnostic information which will display esptool's output. <br> <img src="https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-fsh.png" width="50%" height="50%"/>  </li>
-     <li> Upon flash completion <b> OR FAILURE </b> the program will conclude that it is finished. <br> <img src="https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-done.png" width="50%" height="50%"/> <br> If you suspect flashing has failed, please check the program log in the same directory as the executable for messages from esptool. If you encounter problems that you cannot resolve, please raise an issue. </li>
+     <li> Upon flash completion the program will conclude that it is finished. <br> <img src="https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-done.png" width="50%" height="50%"/> <br> If you suspect flashing has failed, or the program has displayed a fail message, please check the program log in the same directory as the executable for messages from esptool. If you encounter problems that you cannot resolve, feel free to ask by raising an issue. </li>
    </ol>
 
-<h4> CONGRATS! YOU JUST FLASHED YOUR ESP8266! HAVE FUN! </h4>
+<h4> If all went well, congrats. You've done it. Go pwn some AP's. (Only if you have permission of course!) </h4>
+
+<h3> Deauther AP </h3>
+<p> <b> AP Name: </b> pwned <br>
+<b> AP Key: </b> deauther </p>
 
 <h5> © realmrvodka 2021 </h5>
 </div>
