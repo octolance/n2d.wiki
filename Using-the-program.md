@@ -32,6 +32,4 @@
 <h3> Deauther AP </h3>
 <p> <b> AP Name: </b> pwned <br>
 <b> AP Key: </b> deauther </p>
-
-<h5> © realmrvodka 2021 </h5>
 </div>
