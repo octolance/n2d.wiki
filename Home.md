@@ -38,5 +38,5 @@
    <li> <a href="https://github.com/realmrvodka/n2d/wiki/Troubleshoot#ask">Asking for help</a> </li>
 </ul>
 
-<h6> © realmrvodka 2021 </h6>
+<h6> © pseudo8086 (formerly realmrvodka) 2021 </h6>
 
