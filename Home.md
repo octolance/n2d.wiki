@@ -23,7 +23,7 @@ Covers how to download, install and use the N2D22 application as a regular user.
 ### [2. Additional Options](https://github.com/pseudo8086/n2d/wiki/Additional-Options)
 Command-line arguments that can be used to access other N2D22 features.
 
-### [3. Troubleshooting]()
+### [3. Troubleshooting](https://github.com/pseudo8086/n2d/wiki/Troubleshooting)
 Tips for identifying and resolving problems encountered while using the program.
 
 ### [4. FAQ]()
