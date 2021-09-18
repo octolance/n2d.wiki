@@ -30,5 +30,4 @@ Tips for identifying and resolving problems encountered while using the program.
 Frequently asked questions about the program, its features or anything else.
 
 
-##### © pseudo8086 2021-2022
-
+© pseudo8086 2021-2022
