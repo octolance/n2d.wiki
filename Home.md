@@ -1,1 +1,34 @@
-Coming Soon! 
+<div id="top">
+<p align="center">
+  <img alt="Logo" height=128 width=auto src="https://raw.githubusercontent.com/pseudo8086/n2d/master/github/icon.png"/>
+</p>
+<h3 align="center">
+  Espressif Flash Manager (N2D22) Wiki
+</h3>
+<p align="center">
+<img alt="Covering RC1" src="https://img.shields.io/static/v1?label=Covering&message=RC1&color=orange&style=flat-square"/>
+<img alt="Last Update" src="https://img.shields.io/static/v1?label=Last%20Update&message=18th%20Sept%202021&color=dodgerblue&style=flat-square"/>
+</p>
+<h5 align="center">
+  🚧 Please note this Wiki isn't 100% finished, if you find a mistake or can't find what you're looking for raise an issue or create a PR. 🚧
+</h5>
+</div>
+
+### [0. Supported Devices]()
+This section outlines the device support for the N2D22 application, related backends and third party software provided by N2D22.
+
+### [1. Getting Started]()
+Covers how to download, install and use the N2D22 application as a regular user.
+
+### [2. Additional Options]()
+Command-line arguments that can be used to access other N2D22 features.
+
+### [3. Troubleshooting]()
+Tips for identifying and resolving problems encountered while using the program.
+
+### [4. FAQ]()
+Frequently asked questions about the program, its features or anything else.
+
+
+##### © pseudo8086 2021-2022
+
