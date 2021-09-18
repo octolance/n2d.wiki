@@ -20,7 +20,7 @@ This section outlines the device support for the N2D22 application, related back
 ### [1. Getting Started](https://github.com/pseudo8086/n2d/wiki/Getting-Started)
 Covers how to download, install and use the N2D22 application as a regular user.
 
-### [2. Additional Options]()
+### [2. Additional Options](https://github.com/pseudo8086/n2d/wiki/Additional-Options)
 Command-line arguments that can be used to access other N2D22 features.
 
 ### [3. Troubleshooting]()
