@@ -17,7 +17,7 @@
 ### [0. Supported Devices](https://github.com/pseudo8086/n2d/wiki/Supported-Devices)
 This section outlines the device support for the N2D22 application, related backends and third party software provided by N2D22.
 
-### [1. Getting Started]()
+### [1. Getting Started](https://github.com/pseudo8086/n2d/wiki/Getting-Started)
 Covers how to download, install and use the N2D22 application as a regular user.
 
 ### [2. Additional Options]()
