@@ -26,7 +26,7 @@ Command-line arguments that can be used to access other N2D22 features.
 ### [3. Troubleshooting](https://github.com/pseudo8086/n2d/wiki/Troubleshooting)
 Tips for identifying and resolving problems encountered while using the program.
 
-### [4. FAQ]()
+### [4. FAQ](https://github.com/pseudo8086/n2d/wiki/Frequently-Asked-Questions)
 Frequently asked questions about the program, its features or anything else.
 
 
