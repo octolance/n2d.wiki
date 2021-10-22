@@ -8,8 +8,7 @@
 If your device is being detected by your OS but N2D22 can't connect to it, you can try:
 1. Make sure that you've got the correct drivers installed. See [this](https://github.com/pseudo8086/n2d/wiki/Supported-Devices#driver-guide) for details on installing the correct driver. You might need to restart your PC for changes to take effect.
 2. You can try updating *Python* and/or *esptool.py* in case there are bugfixes that resolve the problem.
-3. Examine the log file produced by N2D22, if you see something like `raise SerialException("could not open port {!r}: {!r}".format(self.portstr, ctypes.WinError()))serial.serialutil.SerialException: could not open port 'COM5': PermissionError(13, 'Access is denied.', None, 5)` then try running
-N2D22 with the `--fixdriver` flag to mitigate this error or try *Portable mode*.
+3. Examine the log file produced by N2D22, if you see something like `raise SerialException("could not open port {!r}: {!r}".format(self.portstr, ctypes.WinError()))serial.serialutil.SerialException: could not open port 'COM5': PermissionError(13, 'Access is denied.', None, 5)` then you may need to disable your anti-virus software and try again. If that doesn't work you can try running N2D22 with the `--fixdriver` flag to mitigate this error or try *Portable mode*.
 4. Start N2D22 in *Portable mode* (`--portable`). 
 
 ### General Troubleshooting
