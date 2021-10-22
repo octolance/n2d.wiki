@@ -6,8 +6,8 @@
   Espressif Flash Manager (N2D22) Wiki
 </h3>
 <p align="center">
-<img alt="Covering RC1" src="https://img.shields.io/static/v1?label=Covering&message=RC1&color=orange&style=flat-square"/>
-<img alt="Last Update" src="https://img.shields.io/static/v1?label=Last%20Update&message=18th%20Sept%202021&color=dodgerblue&style=flat-square"/>
+<img alt="Covering RC1" src="https://img.shields.io/static/v1?label=Covering&message=rev2&color=limegreen&style=flat-square"/>
+<img alt="Last Update" src="https://img.shields.io/static/v1?label=Last%20Update&message=22nd%20Oct%202021&color=dodgerblue&style=flat-square"/>
 </p>
 <p align="center">
   🚧 <b>Please note this Wiki isn't 100% finished, if you find a mistake or can't find what you're looking for raise an issue or create a PR.</b> 🚧
