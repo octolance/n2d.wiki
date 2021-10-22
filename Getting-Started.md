@@ -9,7 +9,7 @@
 7. The application will check for *Python* and *esptool.py*. If prompted to install *Python*, choose `Install Python 3.9.7 (Recommended)`.
 8. The application will then check for *esptool.py*. If prompted to install *esptool.py* choose `Install esptool.py (Recommended)`.
 9. The application will repeat the check to ensure everything was installed correctly.
-10. N2D22 will check your system for drivers. If drivers aren't found, you can try plugging your device in and proceeding anyway - Windows should install them automatically or through Windows Update. If the device isn't detected, [install drivers manually](https://github.com/a4004/n2d/wiki/Supported-Devices#driver-guide). **You are advised to reboot once the device drivers are installed otherwise you may face *Access Denied* error messages.**
+10. N2D22 will check your system for drivers. If drivers aren't found, you can try plugging your device in and proceeding anyway - Windows should install them automatically or through Windows Update. If the device isn't detected, [install drivers manually](https://github.com/a4004/n2d/wiki/Supported-Devices#driver-guide).
 11. Assuming your device is detected by the OS it will be detected by N2D22. You will be prompted to confirm it's the correct device, make sure to check the device name listed below the `Found new device` text. If satisfied, choose `Use this device`; otherwise, choose `Don't use this device` and N2D22 will ignore that device and continue searching.
 12. Once the device has been selected, a connection will be established and N2D22 will read the MAC address of your device to verify the connection.
 ### Flash
