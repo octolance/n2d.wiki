@@ -1,6 +1,6 @@
 ### Download & Install
 1. Download the latest version of N2D22 from [here](https://github.com/pseudo8086/n2d/releases/latest) and save it to your PC.
-2. Extract the `N2D22-winAnyCPUdotNet472.zip` file and open the destination folder.
+2. Extract the `N2D22-winAnyCPUdotNet472*.zip` file and open the destination folder.
 3. Right click the file `N2D22.exe` and choose `Properties`.
 4. At the bottom of the *Properties* window, you might see an option to `Unblock`.
 5. If you see the option, tick the box and click `OK`. If the option isn't there, choose `Cancel` or close the window.
