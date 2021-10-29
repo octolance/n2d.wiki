@@ -8,3 +8,11 @@ Depending on your device and model you may need to install a specific driver if 
 |SILABSER (Silicon Labs)|CH34SER (WCH-IC)|FTDI (FTDIChip)|
 |[Direct Download (for Windows)](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip)|[Direct Download (for Windows)](https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Windows_v3_4.zip)|[Direct Download (for Windows)](https://ftdichip.com/wp-content/uploads/2021/08/CDM212364_Setup.zip)|
 
+### Other Operating Systems
+Please note that compatibility with N2D22 is not guaranteed on these platforms even with the use of these drivers. The N2D22 application is compiled for Windows operating systems only and use of compatibility layers such as WINE is not recommended.
+- [macOS - Download CP210x Apple Disk Image Format (.DMG)](https://www.silabs.com/documents/public/software/Mac_OSX_VCP_Driver.zip)
+- [macOS - Download CH340 Package File (.PKG)](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver/raw/master/CH34x_Install_V1.5.pkg)
+- [macOS - Download FTDI App Installer (.APP)](https://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDextInstaller_1_4_7.zip)
+- [Linux 3.x/4.x/5.x - CP210x Source Code (.ZIP)](https://www.silabs.com/documents/login/software/Linux_3.x.x_4.x.x_VCP_Driver_Source.zip)
+- [Linux unspecified - CH340 Source Code (.ZIP)](https://sparks.gogo.co.nz/assets/_site_/downloads/CH340_LINUX.zip)
+- [Linux x64 - FTDI Source Code (.TAR.GZ)](https://www.ftdichip.com/Drivers/VCP/Linux/ftdi_sio.tar.gz)
