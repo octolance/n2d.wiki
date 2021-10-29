@@ -18,7 +18,9 @@
 
 
 ## Remarks
+- Selecting `Don't use this device` will prevent the device from being used at all during the session. If you want to change your mind, you'll need to restart the application.
+---
 - If you choose not to install *Python* and/or *esptool.py* the application will restart in *Portable mode*.
-- If you wish to use this mode, copy the `esptool.exe` from the `legacy` folder into the same folder as the `N2D22.exe` before running. Otherwise you will be prompted to locate the `esptool.exe` in which case, you can browse to the `legacy` folder, select it and click `Open`.
-- You can also start in *Portable mode* by using the `--portable` flag as an argument in the command-line.
-- Selecting `Don't use this device` will prevent the device from being used at all during the session. If you want to change your mind, you'll need to restart the application. 
+- You can start in *Portable mode* by using the `--portable` flag as an argument in the command-line.
+- If you wish to use this mode; before running the program, copy the `esptool.exe` from the `legacy` folder into the same folder as the `N2D22.exe` before running with the portable flag. Otherwise you will be prompted to locate the `esptool.exe` in which case, you can also browse to the `legacy` folder, select it and click `Open`.
+
