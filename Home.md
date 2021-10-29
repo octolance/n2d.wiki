@@ -7,7 +7,7 @@
 </h3>
 <p align="center">
 <img alt="Covering RC1" src="https://img.shields.io/static/v1?label=Covering&message=rev2&color=limegreen&style=flat-square"/>
-<img alt="Last Update" src="https://img.shields.io/static/v1?label=Last%20Update&message=22nd%20Oct%202021&color=dodgerblue&style=flat-square"/>
+<img alt="Last Update" src="https://img.shields.io/static/v1?label=Last%20Update&message=29th%20Oct%202021&color=dodgerblue&style=flat-square"/>
 </p>
 </div>
 
