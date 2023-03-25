@@ -13,22 +13,22 @@ Depending on your device and model you may need to install a specific driver if 
 To install the CP210x driver do the following:
 * Download the zip file from https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip.
 * Extract the files into a folder and enter the folder containing the files.
-* Right click silabser.inf and choose Install.
+* Right click `silabser.inf` and choose `Install`.
 * Follow any additional instructions.
 
 To install the CH34x driver do the following:
 * Download the zip file from https://sparks.gogo.co.nz/assets/_site_/downloads/CH34x_Install_Windows_v3_4.zip.
 * Extract the files into a folder and enter the folder containing the files.
-* Right click CH34x_Install_Windows_v3_4.EXE and choose Run as Administrator.
-* Click on Yes at the User Account Control prompt.
-* Choose INSTALL on the installer window.
+* Right click `CH34x_Install_Windows_v3_4.EXE` and choose `Run as Administrator`.
+* Click on `Yes` at the User Account Control prompt.
+* Choose `INSTALL` on the installer window.
 
 To install the FTDI driver do the following:
 * Download the zip file from https://ftdichip.com/wp-content/uploads/2021/08/CDM212364_Setup.zip
 * Extract the files into a folder and enter the folder containing the files.
-* Right click on CDM212364_Setup.exe and choose Run as Administrator.
-* Click on Yes at the User Account Control prompt.
-* Choose Extract in the installation wizard. A second window may appear after.
+* Right click on `CDM212364_Setup.exe` and choose `Run as Administrator`.
+* Click on `Yes` at the User Account Control prompt.
+* Choose `Extract` in the installation wizard. A second window may appear after.
 * Continue with the installation wizard by following the instructions.
 
 ### Other Operating Systems
